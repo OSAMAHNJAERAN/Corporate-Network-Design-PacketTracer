@@ -18,13 +18,13 @@ The **Secure Enterprise Network Design** is an extensive topology blueprint addr
 
 ## 📷 Topology Screenshots
 
-![Network Layout](assets/topology.png)
+![Network Layout](media/network_topology.png)
 *Figure 1: Full-scale view of the corporate branch topology, illustrating routers, managed switches, and end devices.*
 
-![Simulation Segment 1](assets/network_1.png)
+![Simulation Segment 1](media/network_sim1.png)
 *Figure 2: In-depth view at a localized departmental subnet highlighting switch configurations.*
 
-![Simulation Segment 2](assets/network_2.png)
+![Simulation Segment 2](media/network_sim2.png)
 *Figure 3: Core routing configurations running dynamic protocols for high availability.*
 
 ## 📂 Project Structure
