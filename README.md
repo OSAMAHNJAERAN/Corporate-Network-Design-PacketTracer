@@ -1,4 +1,6 @@
-# 🌐 Secure Enterprise Network Design
+﻿# 🌐 Secure Enterprise Network Design
+
+### 📘 Course Project: TCN6213-COMPUTER NETWORKS
 
 [![Tool: Packet Tracer](https://img.shields.io/badge/Tool-Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco)](https://www.netacad.com/)
 [![Course: Semester 6](https://img.shields.io/badge/Course-Semester_6-blueviolet?style=for-the-badge)]()
